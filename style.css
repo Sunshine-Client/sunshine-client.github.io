@@ -1,0 +1,23 @@
+.img-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.img-btn:focus {
+  outline: none;
+}
+
+.img-btn:focus-visible {
+  outline: 2px solid #D3D3D3;
+}
+
+.img-btn img {
+  display: block;
+  transition: filter 0.2s ease;
+}
+
+.img-btn:hover img {
+  filter: brightness(83%);
+}
